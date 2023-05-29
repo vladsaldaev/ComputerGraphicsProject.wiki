@@ -20,6 +20,6 @@ Engine::Game::GameEntity gameEntity();
 // Initialization of Game game
 Engine::Game::GameEntity gameEntity(Game& game);
 
-// in this variant, 
-// the coordinate system of the gameEntity object becomes the coordinate system of the game object
+// in this variant, the coordinate system of the gameEntity object 
+// becomes the coordinate system of the game object
 ```
