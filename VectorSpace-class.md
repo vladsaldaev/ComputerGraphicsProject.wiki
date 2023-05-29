@@ -4,7 +4,7 @@ This class is responsible for the basis vectors and for performing operations in
 
 ## Attributes
 
-- **basis** (Vector*)- list of vectors included in the basis
+- **basis** (Vector*) - list of vectors included in the basis
 
 - **dim** (int) - dimension of basis (number of vectors in basis)
 
