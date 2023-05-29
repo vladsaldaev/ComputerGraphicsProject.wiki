@@ -17,6 +17,7 @@ __*English is the capital of my code*__
 
 - C++14 
 - standart libraries
+- CMake
 - GTests
 
 ---
