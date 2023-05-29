@@ -23,7 +23,7 @@ VectorSpace vs(basis, 2);
 
 CoordinateSystem cs(pt, space);
 
-Ray(cs);
+Engine::Ray(cs);
 
 // in this case, 
 // the starting point of the ray will be assigned the value of the starting point of the coordinate system, 
@@ -41,7 +41,7 @@ CoordinateSystem cs(pt, space);
 Point initial({1, 2});
 Vector direction({1, 1});
 
-Ray(cs, initial, direction);
+Engine::Ray(cs, initial, direction);
 ```
 
 ## Methods 
