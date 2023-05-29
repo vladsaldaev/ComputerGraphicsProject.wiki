@@ -7,8 +7,8 @@ This class is in the namespace Engine.
 ## Attributes
 
 - identifier (Identifier) - entity identifier
-- cs(CoordinateSystem) - entity coordinate system
-- properties(map<string, PropertyType>) - entity properties
+- cs (CoordinateSystem) - entity coordinate system
+- properties (map <string, PropertyType>) - entity properties
 
 ## Initialization
 
