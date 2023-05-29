@@ -68,3 +68,20 @@ entity.SetProperty("type", "circle");
 entity.RemoveProperty("type");
 // now entity doesn't have property with key "type"
 ```
+
+- HasProperty()
+
+This method checks if specified entity has property with the given key.
+
+```cpp
+Engine::Entity entity();
+
+entity.SetProperty("type", "circle");
+
+bool hasType = entity.HasProperty("type");
+// hasType : true
+bool hasSize =  entity.HasProperty("size");
+// hasSize : false
+```
+
+
