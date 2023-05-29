@@ -174,11 +174,7 @@ If we try to use this method for matrices that don't satisfy this condition, we 
 
 ## Methods
 
-To use the methods of the matrix class, we need to connect the corresponding header file:
-
-```c++
-#include "Matrix.h"
-```
+To use the methods of the matrix class, we need to connect the corresponding header file: Matrix.h
 
 Note: _for all methods matrix/matrices should be initialized._
 
