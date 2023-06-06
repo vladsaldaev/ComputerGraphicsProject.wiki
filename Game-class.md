@@ -1,13 +1,11 @@
 # Game class
 
-
-
 This class is in the namespace Engine
 
 ## Attributes
 
-- gameEntities (EntitiesList) - game entities list
-- cs (CoordinateSystem) - game coordinate system
+- `gameEntities: EntitiesList` &mdash; game entities list
+- `cs: CoordinateSystem` &mdash; game coordinate system
 
 ## Initialization
 
