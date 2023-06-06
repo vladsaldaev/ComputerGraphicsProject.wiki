@@ -15,7 +15,7 @@ This class is in the namespace Engine.
 To create objects of the entity class, we need to connect the appropriate header file: Entity.h
 
 ```cpp
-Engine::Entity entity();
+Engine::Entity entity;
 // in this case coordinate system of the entity will be not initialized
 ```
 
