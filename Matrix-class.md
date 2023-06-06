@@ -4,9 +4,9 @@ This class is responsible for the creation and operations on matrices.
 
 ## Attributes
 
-- **height** (int) - number of rows in the matrix
-- **width** (int) - number of columns in the matrix
-- **elements** (float**) - array of matrix elements
+- `height: int` &mdash; number of rows in the matrix
+- `width: int` &mdash; number of columns in the matrix
+- `elements: float**` &mdash; array of matrix elements
 
 
 ## Initialization
