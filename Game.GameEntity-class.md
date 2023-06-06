@@ -13,7 +13,7 @@ This class inherits from entity class and has no special attributes.
 To create objects of the GameEntity class, we need to connect the following header file: Game.h
 
 ```cpp
-Engine::Game::GameEntity gameEntity();
+Engine::Game::GameEntity gameEntity;
 ```
 
 ```cpp
