@@ -6,7 +6,7 @@ This class is in the namespace Engine.
 
 ## Attributes
 
-- entities (list <Entities>) - list of entities
+- `entities: list<Entity>` &mdash; list of entities
 
 ## Initialization
 
