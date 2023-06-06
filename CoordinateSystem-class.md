@@ -5,8 +5,8 @@ This class contains the initial point and the basis of the system.
 
 ## Attributes
 
-- **initialPoint** (Point) - the initial point of the coordinate system
-- **space** (VectorSpace) - the basis vectors of the coordinate system
+- `initialPoint: Point` &mdash; the initial point of the coordinate system
+- `space: VectorSpace` &mdash; the basis vectors of the coordinate system
 
 
 ## Initialization
