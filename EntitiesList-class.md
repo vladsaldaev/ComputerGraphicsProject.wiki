@@ -13,7 +13,7 @@ This class is in the namespace Engine.
 To create objects of the EntitiesList class, we need to connect the appropriate header file: EntitiesList.h
 
 ```cpp
-Engine::EntitiesList lst();
+Engine::EntitiesList lst;
 ```
 
 ## Methods
