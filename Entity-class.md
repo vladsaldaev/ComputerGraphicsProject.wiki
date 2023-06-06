@@ -1,6 +1,6 @@
 # Entity class
 
-This class is responsible for creating entities their properties.
+This class is responsible for creating entities and their properties.
 
 This class is in the namespace Engine.
 
