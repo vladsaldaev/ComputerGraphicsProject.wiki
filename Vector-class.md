@@ -11,11 +11,11 @@ This class inherits all attributes of the matrix class.
 
 But this class has an extra field:
 
-- **isTransposed** (bool) - a variable that contains information about whether the vector is transposed
+- `isTransposed: bool` &mdash; a variable that contains information about whether the vector is transposed
 
 By default, all vectors are created as columns (width = 1).
 
-The **isTransposed** (bool) field has the value **false** if the vector is a column and **true** if the vector is a row.
+The `isTransposed` field has the value `false` if the vector is a column and `true` if the vector is a row.
 
 
 ## Initialization
