@@ -9,7 +9,7 @@ This class is in the namespace Engine.
 - `existingIdentifiers: unordered_set<string>` &mdash; list of all used identifiers
 - `value: string` &mdash; current identifier
 
-Note: existingIdentifiers is a static attribute
+Note: _`existingIdentifiers` is a static attribute_
 
 ## Initialization
 
