@@ -4,16 +4,15 @@ This class is responsible for the basis vectors and for performing operations in
 
 ## Attributes
 
-- **basis** (Vector*) - list of vectors included in the basis
+- `basis: Vector*` &mdash; list of vectors included in the basis
 
-- **dim** (int) - dimension of basis (number of vectors in basis)
+- `dim: int` &mdash; dimension of basis (number of vectors in basis)
 
 Note: _number of vectors in the basis is equal to their dimension_
 
 ## Initialization
 
 To create objects of the vectorspace class, we need to connect the appropriate header file: VectorSpace.h
-
 
 ```c++
 int dim = 2;
