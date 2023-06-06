@@ -6,8 +6,8 @@ This class is in the namespace Engine.
 
 ## Attributes
 
-- existingIdentifiers (set of strings) - list of all used identifiers
-- value (string) - current identifier
+- `existingIdentifiers: unordered_set<string>` &mdash; list of all used identifiers
+- `value: string` &mdash; current identifier
 
 Note: existingIdentifiers is a static attribute
 
