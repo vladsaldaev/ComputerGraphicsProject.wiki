@@ -21,6 +21,10 @@ Engine::Game(cs, gameEntities, es);
 
 To use the methods of the game class, we need to connect the corresponding header file: Game.h
 
+- GetEventSystem()
+
+This methods returns game EventSystem.
+
 - Run()
 
 This method runs the specified game.
