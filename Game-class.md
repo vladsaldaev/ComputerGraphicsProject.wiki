@@ -6,14 +6,15 @@ This class is in the namespace Engine
 
 - `gameEntities: EntitiesList` &mdash; game entities list
 - `cs: CoordinateSystem` &mdash; game coordinate system
+- `es: EventSystem` &mdash; game events
 
 ## Initialization
 
 To create objects of the game class, we need to connect the appropriate header file: Game.h
 
 ```cpp
-// Initialization of CoordinateSystem cs, EntitiesList gameEntities
-Engine::Game(cs, gameEntities);
+// Initialization of CoordinateSystem cs, EntitiesList gameEntities, EventSystem es;
+Engine::Game(cs, gameEntities, es);
 ```
 
 ## Methods
@@ -22,15 +23,15 @@ To use the methods of the game class, we need to connect the corresponding heade
 
 - Run()
 
-...
+This method runs the specified game.
 
 - Update()
 
-...
+This method updates game parameters.
 
 - Exit()
 
-...
+This method ends the specified game.
 
 - GetEntityClass()
 
